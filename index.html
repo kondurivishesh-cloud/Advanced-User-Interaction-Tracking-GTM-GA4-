@@ -1,0 +1,249 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <!-- Google Tag Manager -->
+  <script>
+    (function(w,d,s,l,i){w[l]=w[l]||[];w[l].push({'gtm.start':
+    new Date().getTime(),event:'gtm.js'});var f=d.getElementsByTagName(s)[0],
+    j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
+    'https://www.googletagmanager.com/gtm.js?id='+i+dl;f.parentNode.insertBefore(j,f);
+    })(window,document,'script','dataLayer','GTM-TV4KFFX9');
+  </script>
+  <!-- End Google Tag Manager -->
+
+  <meta charset="UTF-8" />
+
+  <link rel="stylesheet" href="style.css">
+  <title>NovaTech</title>
+  ...
+</head>
+
+<body>
+
+  <noscript>
+    <iframe src="https://www.googletagmanager.com/ns.html?id=GTM-TV4KFFX9"
+    height="0" width="0" style="display:none;visibility:hidden"></iframe>
+  </noscript>
+
+
+  <!-- =====================================================
+    NAVBAR
+    GTM tip: Add a GTM trigger on clicks inside <nav>
+    using the CSS selector "nav a" to track nav link clicks
+  ====================================================== -->
+  <nav class="navbar" id="navbar">
+    <div class="nav-brand">
+      <span class="brand-dot"></span>
+      NovaTech
+    </div>
+    <ul class="nav-links">
+      <li><a href="#hero"    class="nav-link" data-nav="home">Home</a></li>
+      <li><a href="#product" class="nav-link" data-nav="product">Product</a></li>
+      <li><a href="#contact" class="nav-link" data-nav="contact">Contact</a></li>
+    </ul>
+  </nav>
+
+
+  <!-- =====================================================
+    HERO SECTION
+    The main "product page" area
+  ====================================================== -->
+  <section class="hero" id="hero">
+    <div class="hero-content">
+      <span class="hero-tag">New Release — v3.0</span>
+      <h1 class="hero-title">
+        Build Faster.<br />
+        <span class="accent">Track Smarter.</span>
+      </h1>
+      <p class="hero-sub">
+        NovaTech gives your team real-time analytics, GTM-ready data layers,
+        and zero-config GA4 integration — out of the box.
+      </p>
+
+      <div class="hero-actions">
+        <!--
+          id="buyBtn" ← GTM Click Trigger uses this ID
+          data-* attributes carry extra info to the dataLayer
+        -->
+        <button
+          id="buyBtn"
+          class="btn btn-primary"
+          data-product="novatech-pro"
+          data-price="99"
+          data-currency="USD"
+        >
+          Buy Now — $99
+        </button>
+
+        <!--
+          id="contactBtn" ← GTM Click Trigger uses this ID
+        -->
+        <button
+          id="contactBtn"
+          class="btn btn-outline"
+        >
+          Contact Us
+        </button>
+      </div>
+
+      <div class="hero-stats">
+        <div class="stat"><strong>10K+</strong><span>Users</span></div>
+        <div class="stat"><strong>99.9%</strong><span>Uptime</span></div>
+        <div class="stat"><strong>4.9★</strong><span>Rating</span></div>
+      </div>
+    </div>
+
+    <div class="hero-visual" aria-hidden="true">
+      <div class="dashboard-mockup">
+        <div class="mock-bar" style="height:60%"></div>
+        <div class="mock-bar" style="height:85%"></div>
+        <div class="mock-bar" style="height:45%"></div>
+        <div class="mock-bar" style="height:95%"></div>
+        <div class="mock-bar" style="height:70%"></div>
+        <div class="mock-bar" style="height:55%"></div>
+      </div>
+      <div class="mock-event-log" id="mockLog">
+        <p class="log-title">📡 Live Event Log</p>
+        <!-- JS will inject event entries here -->
+      </div>
+    </div>
+  </section>
+
+
+  <!-- =====================================================
+    SCROLL DEPTH INDICATOR (visual feedback)
+  ====================================================== -->
+  <div class="scroll-indicator">
+    <div class="scroll-fill" id="scrollFill"></div>
+  </div>
+
+
+  <!-- =====================================================
+    PRODUCT SECTION (adds scrollable content below the fold)
+  ====================================================== -->
+  <section class="product" id="product">
+    <h2 class="section-title">Why NovaTech?</h2>
+    <div class="features-grid">
+      <div class="feature-card">
+        <div class="feature-icon">🎯</div>
+        <h3>Precision Tracking</h3>
+        <p>Every click, scroll, and form interaction is captured with rich metadata
+           and pushed to the dataLayer automatically.</p>
+      </div>
+      <div class="feature-card">
+        <div class="feature-icon">⚡</div>
+        <h3>GTM-Native</h3>
+        <p>Built-in IDs and data attributes mean your GTM triggers just work —
+           no custom JavaScript variables required.</p>
+      </div>
+      <div class="feature-card">
+        <div class="feature-icon">📊</div>
+        <h3>GA4 Ready</h3>
+        <p>Events flow straight into GA4 through GTM with full parameter support
+           for conversion modelling and audiences.</p>
+      </div>
+      <div class="feature-card">
+        <div class="feature-icon">🔒</div>
+        <h3>Privacy First</h3>
+        <p>Consent-mode compatible. No PII is ever sent to the dataLayer unless
+           you explicitly choose to include it.</p>
+      </div>
+    </div>
+  </section>
+
+
+  <!-- =====================================================
+    CONTACT / FORM SECTION
+    id="formSubmit" on the form ← GTM Form Submit Trigger
+  ====================================================== -->
+  <section class="contact-section" id="contact">
+    <div class="contact-wrapper">
+      <div class="contact-copy">
+        <h2>Get in Touch</h2>
+        <p>Have questions about GTM setup or GA4 integration?
+           Drop us a message and we'll get back within 24 hours.</p>
+        <ul class="contact-perks">
+          <li>✓ Free 30-min onboarding call</li>
+          <li>✓ GTM container review included</li>
+          <li>✓ No commitment required</li>
+        </ul>
+      </div>
+
+      <!--
+        id="formSubmit" ← used by GTM Form Submit trigger
+        novalidate   ← we handle validation in JS before pushing to dataLayer
+      -->
+      <form id="formSubmit" class="contact-form" novalidate>
+        <div class="form-group">
+          <label for="userName">Full Name</label>
+          <input
+            type="text"
+            id="userName"
+            name="name"
+            placeholder="Jane Smith"
+            autocomplete="name"
+            required
+          />
+        </div>
+
+        <div class="form-group">
+          <label for="userEmail">Email Address</label>
+          <input
+            type="email"
+            id="userEmail"
+            name="email"
+            placeholder="jane@company.com"
+            autocomplete="email"
+            required
+          />
+        </div>
+
+        <div class="form-group">
+          <label for="userMessage">Message <span class="optional">(optional)</span></label>
+          <textarea
+            id="userMessage"
+            name="message"
+            rows="4"
+            placeholder="Tell us about your tracking setup…"
+          ></textarea>
+        </div>
+
+        <!-- Submit button — tracked via form's submit event -->
+        <button type="submit" class="btn btn-primary full-width">
+          Send Message →
+        </button>
+
+        <!-- Success message (hidden by default, shown after submit) -->
+        <div class="form-success" id="formSuccess" hidden>
+          ✅ Message sent! Check your GA4 DebugView for the <code>form_submit</code> event.
+        </div>
+      </form>
+    </div>
+  </section>
+
+
+  <!-- =====================================================
+    FOOTER
+  ====================================================== -->
+  <footer class="footer">
+    <p>© 2025 NovaTech Demo · Built for GTM + GA4 Learning</p>
+    <p class="footer-note">
+      Open DevTools → Console to see all dataLayer pushes in real time.
+    </p>
+  </footer>
+
+
+  <!-- =====================================================
+    SCROLL DEPTH MILESTONE TOAST
+    Appears when the user crosses 50 % scroll depth
+  ====================================================== -->
+  <div class="toast" id="scrollToast" hidden>
+    📍 scroll_50 event fired → dataLayer pushed!
+  </div>
+
+
+  <!-- Main tracking script -->
+  <script src="script.js"></script>
+
+</body>
+</html>
